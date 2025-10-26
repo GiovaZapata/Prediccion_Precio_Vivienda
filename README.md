@@ -64,10 +64,11 @@ Puede descargar el código fuente clonando este repositorio usando Git:
 2. Clone el repositorio
 
 ```
-git clone <GITHUB_REPO_URL>
+git clone <(https://github.com/GiovaZapata/Prediccion_Precio_Vivienda.git)>
 ```
 
 3. Abra el archivo notebook ** *.ipynb** en Anaconda.
+4. Ejecute el programa, tomando en cuenta las librerias que se requieran
 
 ```
 jupyter notebook <FILE.ipynb
