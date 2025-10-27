@@ -22,21 +22,22 @@
     - [Las Variables Más Significativas Son:](#las-variables-más-significativas-son)
 
 ## Introducción
+
 El proyecto tiene como objetivo analizar y modelar los precios de venta de viviendas utilizando el conjunto de datos Ames Housing Dataset. La base de datos contiene información detallada sobre propiedades residenciales, incluyendo variables estructurales, materiales de construcción, ubicación, calidad y condiciones del inmueble.
 A través de un proceso de análisis exploratorio de datos (EDA), se examinan, valores atípicos, correlaciones y distribuciones relevantes. Posteriormente, se realiza la limpieza, transformación y preparación del conjunto de datos para entrenar varios modelos predictivos.
 Se aplican diferentes técnicas de regresión (Lineal, Ridge, Lasso, Random Forest y XGBoost), evaluadas mediante métricas estadísticas como RMSE y R², con el propósito de identificar el modelo más preciso para estimar el precio de venta de una vivienda.
 Finalmente, se selecciona el modelo XGBoost como el más eficiente, mostrando el mejor desempeño predictivo y una capacidad superior para capturar relaciones no lineales entre las variables. Este análisis proporciona una visión integral del proceso de modelado, desde la exploración inicial hasta la interpretación final de resultados.
-...
 
 ### Métodos Utilizados
+
     1. Linear Regression
     2. Lasso Regression
     3. Ridge Regression
     4. Random Forest Regressor
     5. XGBoost Regressor
-...
 
 ### Tecnologías
+
 * Python
 * Pandas
 * numpy 
@@ -45,15 +46,14 @@ Finalmente, se selecciona el modelo XGBoost como el más eficiente, mostrando el
 * scikit-learn 
 * xgboost 
 * statsmodels
-...
 
 ## Descarga y Configuración
+
 ### Requisitos Previos
 
 Este proyecto necesita que Anaconda esté instalado en la computadora o alguna otra interface como visual estudio y python.
 
 Para más detalles sobre la instalación, visite: https://docs.anaconda.com/anaconda/install/index.html, https://code.visualstudio.com/docs, https://docs.python.org/3/download.html 
-
 
 ### Cómo Ejecutar
 
@@ -63,25 +63,31 @@ Puede descargar el código fuente clonando este repositorio usando Git:
 
 2. Clone el repositorio
 
-```
-git clone <(https://github.com/GiovaZapata/Prediccion_Precio_Vivienda.git)>
-```
-
-3. Abra el archivo notebook ** *.ipynb** en Anaconda.
-4. Ejecute el programa, tomando en cuenta las librerias que se requieran
-
-```
-jupyter notebook <FILE.ipynb
+```bash
+git clone https://github.com/GiovaZapata/Prediccion_Precio_Vivienda.git
 ```
 
+3. Instale las dependencias
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Abra el archivo notebook **MDSv6_ML_P1_Regresion Avanzada.ipynb.ipynb** en Anaconda.
+
+```bash
+jupyter notebook MDSv6_ML_P1_Regresion Avanzada.ipynb.ipynb
+```
 
 ## Declaración del Problema
+
 Determinar el precio de una vivienda en base a diferentes variables utilizando la base de datos de Ames Housing Dataset
-...
+
 
 ### Objetivo Comercial
+
 Desarrollar un modelo predictivo confiable que permita estimar el precio de venta de una vivienda en funcion a diferentes variables para optimizar la toma de decision en estrategias de evaluacion de inmueble, inversion y financiamiento inmobiliario
-...
+
 
 ---
 
@@ -107,7 +113,9 @@ Desarrollar un modelo predictivo confiable que permita estimar el precio de vent
 9. Conclusión y Análisis Final.
 
 ### Conclusiones
+
 El proyecto demuestra cómo la aplicación de técnicas de análisis exploratorio, limpieza, regularización y modelado predictivo avanzado permite construir modelos sólidos y explicativos del precio de venta de viviendas. lo que permite determinar el precio de una vivienda cuando se introduja nueva inforamcion de forma eficiente.
+
 ### Conclusions
 
 R2_Score for Linear regresion is 0.914
@@ -117,12 +125,14 @@ R2_Score for RandomForest regresion is 0.884
 R2_Score for XGBoost regresion is 0.917
 
 #### Linear Regression
+
 * **Optimal Lambda Value:** 20.0
 * **R2 Score Train:**  0.914
 * **R2 Test Score:**   0.75
 * **RMSE Test:**       0.213
 
 #### Lasso Regression
+
 * **Optimal Lambda Value:** 0.005
 * **Variables Retenidas:**  86
 * **R2 Score Train:**  0.908
@@ -130,13 +140,14 @@ R2_Score for XGBoost regresion is 0.917
 * **RMSE Test:**       0.1418
 
 #### Ridge Regression
+
 * **Optimal Lambda Value:** 20.0
 * **R2 Score Train:** 0.911
 * **R2 Test Score:**  0.877
 * **RMSE Test:**      0.151
 
-
 #### Random Forest Regressor
+
 * **max_depthe:** 16
 * **min_samples_split:** 2
 * **n_estimators:** 300
@@ -145,6 +156,7 @@ R2_Score for XGBoost regresion is 0.917
 * **RMSE Test:**       0.147
 
 #### XGBoost Regressor
+
 * **colsample_bytree:** 0.8
 * **learning_rate:** 0.05
 * **max_depth:** 4
@@ -155,6 +167,7 @@ R2_Score for XGBoost regresion is 0.917
 * **RMSE Test:**       0.134
 
 #### Las Variables Más Significativas Son:
+
 * OverallQual
 * GrLivArea
 * GarageFinish_Unf
